@@ -136,8 +136,13 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round
 .footer a { color: #fff; }
 .footer p { margin: 0; }
 
-/* Przycisk telefonu na telefonie */
-.callbar { display: none; }
+/* Pływający przycisk telefonu */
+.callbar { position: fixed; right: 20px; bottom: 20px; z-index: 30; width: 62px; height: 62px; border-radius: 50%; background: var(--accent); color: var(--on-accent); display: grid; place-items: center; box-shadow: 0 6px 20px rgba(0,0,0,.35); transition: transform .2s, background .2s; }
+.callbar:hover { transform: scale(1.08); background: #d6b25f; }
+.callbar svg { width: 28px; height: 28px; stroke-width: 2; }
+.callbar::before { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px solid var(--accent); animation: ring 2.2s ease-out infinite; }
+@keyframes ring { 0% { transform: scale(1); opacity: .8; } 100% { transform: scale(1.6); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .callbar::before { animation: none; } }
 
 @media (max-width: 900px) {
   .hero-in, .split, .contact-in, .duo { grid-template-columns: 1fr; gap: 32px; }
@@ -154,13 +159,9 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round
 }
 
 @media (max-width: 600px) {
-  body { font-size: 17px; padding-bottom: 64px; }
-  .topbar span { display: none; }
-  .topbar .wrap { justify-content: center; }
+  body { font-size: 17px; }
   .hero-cta .btn { width: 100%; }
   .facts { gap: 20px; justify-content: space-between; }
   .facts strong { font-size: 1.35rem; }
   .map iframe { height: 280px; }
-  .callbar { display: flex; align-items: center; justify-content: center; gap: 10px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: var(--accent); color: var(--on-accent); font-weight: 600; text-decoration: none; padding: 16px; }
-  .callbar svg { width: 20px; height: 20px; }
 }
