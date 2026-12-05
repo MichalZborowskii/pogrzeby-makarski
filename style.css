@@ -1,0 +1,146 @@
+/* Kolory tymczasowe - do podmiany na kolory z wizytówki */
+:root {
+  --ink: #1f2326;        /* tekst, ciemne tło */
+  --ink-soft: #4a5055;
+  --paper: #ffffff;
+  --paper-alt: #f4f2ee;
+  --line: #e2ded6;
+  --accent: #8a6d3b;     /* kolor marki */
+  --accent-dark: #6f562c;
+  --on-accent: #ffffff;
+  --serif: "Cormorant Garamond", Georgia, serif;
+  --sans: "Source Sans 3", system-ui, -apple-system, sans-serif;
+  --radius: 6px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body { margin: 0; font-family: var(--sans); font-size: 18px; line-height: 1.6; color: var(--ink); background: var(--paper); }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--accent-dark); }
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.15; margin: 0 0 .5em; }
+h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); }
+h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); }
+h3 { font-size: 1.45rem; }
+p { margin: 0 0 1em; }
+svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+
+.wrap { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+.eyebrow { font-size: .82rem; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin-bottom: .6em; }
+.lead { font-size: 1.12rem; color: var(--ink-soft); }
+
+/* Pasek górny */
+.topbar { background: var(--ink); color: #fff; font-size: .9rem; }
+.topbar .wrap { display: flex; justify-content: space-between; gap: 12px; padding-top: 8px; padding-bottom: 8px; }
+.topbar a { color: #fff; font-weight: 600; text-decoration: none; }
+
+/* Nagłówek */
+.header { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.96); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); }
+.header-in { display: flex; align-items: center; justify-content: space-between; min-height: 72px; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+.brand-mark { width: 40px; height: 40px; border: 1.5px solid var(--accent); border-radius: 50%; display: grid; place-items: center; color: var(--accent); }
+.brand-mark svg { width: 22px; height: 22px; }
+.brand-text { display: flex; flex-direction: column; line-height: 1.05; }
+.brand-text strong { font-size: .75rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 600; color: var(--ink-soft); }
+.brand-text em { font-family: var(--serif); font-style: normal; font-size: 1.6rem; font-weight: 600; }
+.nav { display: flex; gap: 28px; }
+.nav a { color: var(--ink); text-decoration: none; font-weight: 600; font-size: .98rem; }
+.nav a:hover { color: var(--accent); }
+.burger { display: none; background: none; border: 0; width: 44px; height: 44px; cursor: pointer; }
+.burger span { display: block; height: 2px; background: var(--ink); margin: 7px 10px; }
+
+/* Przyciski */
+.btn { display: inline-block; padding: 14px 24px; border-radius: var(--radius); font-weight: 600; text-decoration: none; text-align: center; transition: background .2s, color .2s; }
+.btn-primary { background: var(--accent); color: var(--on-accent); }
+.btn-primary:hover { background: var(--accent-dark); }
+.btn-ghost { border: 1.5px solid var(--line); color: var(--ink); }
+.btn-ghost:hover { border-color: var(--accent); color: var(--accent-dark); }
+
+/* Hero */
+.hero { background: var(--paper-alt); padding: 64px 0; }
+.hero-in { display: grid; grid-template-columns: 1.05fr 1fr; gap: 56px; align-items: center; }
+.hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 36px; }
+.facts { list-style: none; padding: 24px 0 0; margin: 0; display: flex; gap: 40px; border-top: 1px solid var(--line); }
+.facts li { font-size: .92rem; color: var(--ink-soft); display: flex; flex-direction: column; }
+.facts strong { font-family: var(--serif); font-size: 1.7rem; color: var(--ink); }
+.hero-img img { border-radius: var(--radius); aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
+
+/* Sekcje */
+.section { padding: 88px 0; }
+.section-alt { background: var(--paper-alt); }
+.sec-head { max-width: 680px; margin-bottom: 48px; }
+.sec-head p:last-child { color: var(--ink-soft); }
+
+/* Karty usług */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 20px; }
+.card { border: 1px solid var(--line); border-radius: var(--radius); padding: 28px 24px; background: var(--paper); transition: border-color .2s, transform .2s; }
+.card:hover { border-color: var(--accent); transform: translateY(-2px); }
+.card p { color: var(--ink-soft); font-size: 1rem; margin: 0; }
+.ico { width: 46px; height: 46px; color: var(--accent); margin-bottom: 14px; }
+.ico svg { width: 100%; height: 100%; }
+
+/* Kroki */
+.steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; counter-reset: s; }
+.steps li { background: var(--paper); border-radius: var(--radius); padding: 32px 28px; position: relative; }
+.steps p { color: var(--ink-soft); margin: 0; }
+.num { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--accent); color: var(--on-accent); font-family: var(--serif); font-size: 1.4rem; font-weight: 600; margin-bottom: 16px; }
+
+/* Zasiłek */
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+.split-img img { border-radius: var(--radius); aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
+.ticks { list-style: none; padding: 0; margin: 0 0 28px; }
+.ticks li { padding-left: 32px; position: relative; margin-bottom: 10px; }
+.ticks li::before { content: ""; position: absolute; left: 4px; top: .5em; width: 12px; height: 7px; border-left: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(-45deg); }
+
+/* Cmentarze */
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.panel { background: var(--paper); border-radius: var(--radius); padding: 36px 32px; }
+.panel p { color: var(--ink-soft); }
+.link { font-weight: 600; text-decoration: none; }
+
+/* Kontakt */
+.contact { background: var(--ink); color: #fff; }
+.contact .lead { color: rgba(255,255,255,.75); }
+.contact .eyebrow { color: #fff; opacity: .7; }
+.contact-in { display: grid; grid-template-columns: 1fr 1.1fr; gap: 56px; align-items: start; }
+.phones { list-style: none; padding: 0; margin: 28px 0; }
+.phones li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,.15); }
+.phones span { font-size: .9rem; opacity: .7; }
+.phones a { color: #fff; font-family: var(--serif); font-size: 1.7rem; font-weight: 600; text-decoration: none; }
+.addr { opacity: .85; }
+.addr a { color: #fff; }
+.map iframe { width: 100%; height: 380px; border: 0; border-radius: var(--radius); filter: grayscale(.6); }
+
+/* Stopka */
+.footer { background: #15181a; color: rgba(255,255,255,.65); font-size: .9rem; padding: 32px 0 40px; }
+.footer-in { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+.footer strong { color: #fff; }
+.footer a { color: #fff; }
+.footer p { margin: 0; }
+
+/* Przycisk telefonu na telefonie */
+.callbar { display: none; }
+
+@media (max-width: 900px) {
+  .hero-in, .split, .contact-in, .duo { grid-template-columns: 1fr; gap: 32px; }
+  .hero { padding: 40px 0 48px; }
+  .hero-img { order: -1; }
+  .steps { grid-template-columns: 1fr; }
+  .section { padding: 64px 0; }
+  .nav { display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--paper); flex-direction: column; gap: 0; border-bottom: 1px solid var(--line); }
+  .nav.open { display: flex; }
+  .nav a { padding: 14px 20px; border-top: 1px solid var(--line); }
+  .burger { display: block; }
+}
+
+@media (max-width: 600px) {
+  body { font-size: 17px; padding-bottom: 64px; }
+  .topbar span { display: none; }
+  .topbar .wrap { justify-content: center; }
+  .hero-cta .btn { width: 100%; }
+  .facts { gap: 20px; justify-content: space-between; }
+  .facts strong { font-size: 1.35rem; }
+  .map iframe { height: 280px; }
+  .callbar { display: flex; align-items: center; justify-content: center; gap: 10px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: var(--accent); color: var(--on-accent); font-weight: 600; text-decoration: none; padding: 16px; }
+  .callbar svg { width: 20px; height: 20px; }
+}
