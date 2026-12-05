@@ -94,6 +94,8 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round
 .ico svg { width: 100%; height: 100%; }
 
 /* Kroki */
+.wide { margin-bottom: 32px; }
+.wide img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius); }
 .steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; counter-reset: s; }
 .steps li { background: var(--paper); border-radius: var(--radius); padding: 32px 28px; position: relative; }
 .steps p { color: var(--ink-soft); margin: 0; }
