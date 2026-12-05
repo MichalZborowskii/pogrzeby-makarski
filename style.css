@@ -60,7 +60,8 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round
 
 /* Hero - jak wizytówka: grafit, złota linia, złoty pas na dole */
 .hero { position: relative; color: #fff; padding: 72px 0 80px; background: radial-gradient(ellipse at 70% 30%, #3a393b 0%, var(--ink) 60%, var(--ink-deep) 100%); }
-.hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 8px; background: linear-gradient(90deg, #9c7a30, #e2c27a 45%, #b48c3c 70%, #8c6c28); }
+.hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 10px; background: linear-gradient(90deg, #9c7a30, #e2c27a 45%, #b48c3c 70%, #8c6c28); }
+.hero::before { content: ""; position: absolute; right: 16%; bottom: 0; width: 14px; height: 10px; background: var(--ink-deep); transform: skewX(-35deg); z-index: 1; }
 .hero .eyebrow { color: var(--accent); }
 .hero h1 { color: #fff; }
 .hero .lead { color: rgba(255,255,255,.78); }
