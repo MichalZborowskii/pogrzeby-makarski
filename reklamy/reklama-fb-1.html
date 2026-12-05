@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Roboto:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1350px; }
+  body { background: #262527; color: #fff; font-family: Roboto, sans-serif; position: relative; overflow: hidden; }
+  .photo { position: absolute; top: 170px; left: 0; right: 0; height: 520px; background: url(../img/ceremonia.jpg) center 0% / cover; filter: grayscale(.3) brightness(.9); }
+  .fade { position: absolute; top: 170px; left: 0; right: 0; height: 520px; background: linear-gradient(180deg, #262527 0%, rgba(38,37,39,0) 18%, rgba(38,37,39,0) 55%, #262527 100%); }
+  .brand { position: absolute; top: 48px; left: 0; right: 0; text-align: center; }
+  .brand b { display: block; font-weight: 500; font-size: 30px; letter-spacing: .14em; color: #d4b062; }
+  .brand i { display: block; margin-top: 8px; font-size: 26px; color: #d4b062; }
+  .content { position: absolute; top: 650px; left: 90px; right: 90px; }
+  h1 { font-family: "Cormorant Garamond", serif; font-weight: 500; font-size: 72px; line-height: 1.05; margin-bottom: 36px; }
+  ul { list-style: none; border-top: 1px solid rgba(212,176,98,.45); }
+  li { display: flex; gap: 28px; padding: 20px 0; border-bottom: 1px solid rgba(212,176,98,.45); font-size: 29px; color: rgba(255,255,255,.88); }
+  li span { color: #d4b062; font-size: 26px; width: 30px; padding-top: 2px; }
+  .phone { position: absolute; left: 90px; right: 90px; bottom: 100px; display: flex; justify-content: space-between; align-items: flex-end; }
+  .phone small { display: block; font-size: 22px; letter-spacing: .12em; text-transform: uppercase; color: rgba(255,255,255,.6); margin-bottom: 6px; }
+  .phone strong { font-family: "Cormorant Garamond", serif; font-weight: 600; font-size: 84px; color: #d4b062; line-height: 1; }
+  .phone .addr { text-align: right; font-size: 24px; line-height: 1.45; color: rgba(255,255,255,.75); }
+  .band { position: absolute; left: 0; right: 0; bottom: 0; height: 26px; background: linear-gradient(90deg, #9c7a30, #e2c27a 45%, #b48c3c 70%, #8c6c28); }
+  .band::after { content: ""; position: absolute; right: 17%; top: 0; bottom: 0; width: 26px; background: #262527; transform: skewX(-35deg); }
+</style>
+</head>
+<body>
+  <div class="photo"></div><div class="fade"></div>
+  <div class="brand"><b>MAKARSCY USŁUGI POGRZEBOWE</b><i>Czynne całą dobę</i></div>
+  <div class="content">
+    <h1>Zajmiemy się wszystkim,<br>czego teraz nie musisz.</h1>
+    <ul>
+      <li><span>1</span>Przewóz zmarłego o każdej porze, własna chłodnia</li>
+      <li><span>2</span>Formalności w urzędzie i zasiłek z ZUS lub KRUS</li>
+      <li><span>3</span>Ceremonia ustalona z rodziną, krok po kroku</li>
+    </ul>
+  </div>
+  <div class="phone">
+    <div><small>Zadzwoń, odbieramy 24h</small><strong>608 336 033</strong></div>
+    <div class="addr">ul. Runowska 14<br>Węgorzyno<br>tel. 781 933 373</div>
+  </div>
+  <div class="band"></div>
+</body>
+</html>
