@@ -17,6 +17,7 @@
 html { scroll-behavior: smooth; scroll-padding-top: 80px; }
 body { margin: 0; font-family: var(--sans); font-size: 18px; line-height: 1.6; color: var(--ink); background: var(--paper); }
 img { max-width: 100%; height: auto; display: block; }
+figure { margin: 0; }
 a { color: var(--accent-dark); }
 h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.15; margin: 0 0 .5em; }
 h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); }
