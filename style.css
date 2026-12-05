@@ -75,7 +75,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round
 .facts strong { font-family: var(--serif); font-size: 1.7rem; color: var(--accent); }
 .hero-img { position: relative; padding-left: 28px; }
 .hero-img::before { content: ""; position: absolute; left: 0; top: 8%; bottom: 8%; width: 2px; background: linear-gradient(180deg, transparent, var(--accent) 30%, var(--accent) 70%, transparent); }
-.hero-img img { border-radius: var(--radius); aspect-ratio: 4 / 3; object-fit: cover; object-position: 40% center; width: 100%; }
+.hero-img img { border-radius: var(--radius); aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
 
 /* Sekcje */
 .section { padding: 88px 0; }
